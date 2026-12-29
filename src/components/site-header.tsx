@@ -149,9 +149,7 @@ function NavLinks({ locale }: { locale: Locale }) {
       <Link href={`/${locale}/${journalBase(locale)}`} className="text-charcoal no-underline">
         {t("journal", locale)}
       </Link>
-      <Link href={`/${locale}#phase2`} className="text-sage no-underline">
-        {t("guides", locale)}
-      </Link>
+      <span className="text-sage">{t("guides", locale)}</span>
     </nav>
   );
 }

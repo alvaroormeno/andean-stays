@@ -3,7 +3,6 @@ import { Suspense } from "react";
 import { Directory } from "@/components/directory";
 import { JsonLd } from "@/components/json-ld";
 import { JournalPreview } from "@/components/journal-preview";
-import { PhaseTwo } from "@/components/phase-two";
 import { PhotoCreditLine } from "@/components/photo-credit";
 import { StayImage } from "@/components/stay-image";
 import { REGIONS } from "@/lib/data";
@@ -116,7 +115,6 @@ export default async function HomePage({
         <Directory locale={locale} searchParams={searchParams} />
       </Suspense>
       <JournalPreview locale={locale} />
-      <PhaseTwo locale={locale} />
     </>
   );
 }
