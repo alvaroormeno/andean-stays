@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Editorial placeholder of an Andean valley at golden hour">
+  <defs>
+    <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0DCC0"/>
+      <stop offset="45%" stop-color="#D7A57A"/>
+      <stop offset="100%" stop-color="#6A5344"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#heroSky)"/>
+  <circle cx="1240" cy="210" r="90" fill="#F7F3EC" opacity="0.7"/>
+  <path d="M0 430 L220 250 L430 400 L680 180 L940 410 L1180 230 L1600 420 L1600 900 L0 900 Z" fill="#6E5A48"/>
+  <path d="M0 540 L260 360 L500 520 L780 310 L1080 530 L1360 370 L1600 500 L1600 900 L0 900 Z" fill="#4E4338"/>
+  <path d="M0 680 C300 610 560 740 860 660 C1120 590 1360 700 1600 650 L1600 900 L0 900 Z" fill="#3F4A3C"/>
+  <rect x="690" y="560" width="220" height="130" fill="#F7F3EC" opacity="0.78"/>
+  <polygon points="670,560 800,470 930,560" fill="#A85438"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Editorial placeholder for the Sacred Valley">
+  <defs>
+    <linearGradient id="valleySky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8D7BE"/>
+      <stop offset="60%" stop-color="#C4A07A"/>
+      <stop offset="100%" stop-color="#5E6B5A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#valleySky)"/>
+  <path d="M0 380 L160 220 L310 340 L490 160 L700 350 L880 190 L1200 360 L1200 900 L0 900 Z" fill="#7A6A52"/>
+  <path d="M0 500 L200 340 L390 470 L610 300 L840 490 L1200 370 L1200 900 L0 900 Z" fill="#5E6B5A"/>
+  <path d="M0 620 C240 560 420 680 680 610 C900 552 1040 640 1200 600 L1200 900 L0 900 Z" fill="#8C7A58"/>
+  <path d="M0 700 C280 650 500 760 760 700 C980 650 1100 730 1200 700 L1200 900 L0 900 Z" fill="#4F5A48"/>
+  <rect x="470" y="545" width="180" height="110" fill="#F7F3EC" opacity="0.8"/>
+  <polygon points="455,545 560,470 665,545" fill="#A85438" opacity="0.85"/>
+</svg>

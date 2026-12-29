@@ -1,1 +1,81 @@
-# andean-stays
+# Andean Stays
+
+Bilingual curated hotel directory and editorial travel guide for the Andean region. Version 1 launches on Peru: Lima, Cusco, and the Sacred Valley.
+
+The site is a Next.js App Router project with TypeScript and Tailwind CSS. There is no database in v1. Stays live in typed data files, and Journal articles live in MDX, behind a small data layer so a CMS or Supabase can be added later without rewriting the frontend.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Then open [http://localhost:3000](http://localhost:3000). The root path redirects to `/en` or `/es`.
+
+```bash
+npm run typecheck
+npm run lint
+npm run build
+```
+
+## Structure
+
+- `src/app/[locale]/` — English and Spanish routes
+- `src/lib/data/` — countries, regions, neighborhoods, budgets, vibes, stays, and Journal metadata
+- `src/lib/affiliates.ts` — the only place booking URLs are configured
+- `src/content/journal/en` and `src/content/journal/es` — MDX article drafts
+- `src/components/` — header, filters, stay cards, directory, and article layout
+- `public/images/placeholders/` — editorial placeholders until licensed photos exist
+
+Locale routes:
+
+- `/en` and `/es` — home
+- `/en/peru` and `/es/peru` — Peru directory
+- `/en/peru/lima` — region directory, same pattern for `cusco` and `sacred-valley`
+- `/en/peru/lima/stays/hotel-b` — stay page
+- `/en/journal/...` and `/es/revista/...` — Journal
+
+Filters live in the query string, for example `?neighborhood=barranco` or `?vibe=historic-casona`. Neighborhood options depend on the selected region.
+
+## Add a stay
+
+1. Add a typed object to `src/lib/data/stays.ts`.
+2. Give it a slug, country, region, neighborhood, budget, vibe tags, bilingual `why` and `tip`, and one `image` path.
+3. Add the same slug to `src/lib/affiliates.ts` with an empty string until a real partner URL exists.
+4. If the stay needs a new neighborhood, add that neighborhood to `src/lib/data/taxonomy.ts` and list it on the region.
+
+The stay page, directory cards, sitemap, and Journal links all read from that data layer.
+
+## Add a Journal article
+
+1. Add metadata to `src/lib/data/journal.ts`, including English and Spanish slugs, featured stay slugs, and the filtered directory path.
+2. Write the English draft in `src/content/journal/en/` and the Spanish draft in `src/content/journal/es/`.
+3. Register both files in `src/lib/journal-content.ts`.
+
+Keep facts limited to the stay data or a source you have checked. Do not invent prices, ratings, or reviews.
+
+## Add a country
+
+Adding Bolivia, Chile, or Ecuador should mostly mean adding data:
+
+1. Set the country to `live` in `src/lib/data/countries.ts`.
+2. Add its regions and neighborhoods in `src/lib/data/taxonomy.ts`.
+3. Add its stays in `src/lib/data/stays.ts`.
+4. Add country routes if you want a landing page beyond the existing Peru folder shape. A later country can follow the same pattern, for example `/en/bolivia/la-paz`.
+
+The country switcher already lists the planned countries as Soon / Pronto.
+
+## Affiliate links
+
+Put partner booking URLs in `src/lib/affiliates.ts`, keyed by stay slug. While a URL is empty, the stay page does not show a Check rates button. When a URL is present, the button uses `rel="sponsored nofollow"`.
+
+The footer includes a short affiliate disclosure in both languages.
+
+## Photos
+
+Each stay has one `image` field. v1 uses local SVG placeholders. When licensed photographs are available, drop the files into `public/images/stays/` and change that field. Do not hotlink hotel photos.
+
+## Budget labels
+
+The `$` to `$$$$` bands are approximate editorial guidance in USD per night, not checked live rates. The site labels them that way.
