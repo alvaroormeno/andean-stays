@@ -129,8 +129,8 @@ export const REGION_GUIDE = {
       es: "Una capital con el mar al lado. Nosotros nos quedaríamos en Barranco, un distrito pequeño con casonas antiguas, galerías y bares, desde donde puedes ir por el malecón hasta Miraflores.",
     },
     goodFor: {
-      en: "A few days of good food, art and sea views.",
-      es: "Comer rico, ver arte y pasear frente al mar.",
+      en: "a few days of good food, art and sea views.",
+      es: "comer rico, ver arte y pasear frente al mar.",
     },
     seeHotels: {
       en: "See hotels in Lima",
@@ -143,8 +143,8 @@ export const REGION_GUIDE = {
       es: "Aquí puedes dormir en una casona colonial, y algunas conservan muros incas. Cerca de la Plaza de Armas se camina con más facilidad; San Blas tiene mucho encanto, pero hay que subir. La ciudad está a unos 3400 metros de altura, así que vale la pena tomarse el primer día con calma.",
     },
     goodFor: {
-      en: "History, and seeing the main sights on foot.",
-      es: "Quienes disfrutan la historia y quieren recorrer el centro a pie.",
+      en: "history, and seeing the main sights on foot.",
+      es: "quienes disfrutan la historia y quieren recorrer el centro a pie.",
     },
     seeHotels: {
       en: "See hotels in Cusco",
@@ -157,8 +157,8 @@ export const REGION_GUIDE = {
       es: "Sus pueblos están más abajo que Cusco: Urubamba queda a unos 2870 metros y Ollantaytambo, a unos 2790. En los alrededores de Urubamba hay hoteles con jardines y vista a las montañas, y Ollantaytambo te conviene si vas a tomar el tren a Machu Picchu.",
     },
     goodFor: {
-      en: "Your first nights in the mountains, or a slower few days with family.",
-      es: "Las primeras noches en la sierra o unos días tranquilos en familia.",
+      en: "your first nights in the mountains, or a slower few days with family.",
+      es: "las primeras noches en la sierra o unos días tranquilos en familia.",
     },
     seeHotels: {
       en: "See hotels in the Sacred Valley",

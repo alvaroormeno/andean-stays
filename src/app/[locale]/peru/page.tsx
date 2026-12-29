@@ -7,7 +7,7 @@ import { PhotoCreditLine } from "@/components/photo-credit";
 import { StayImage } from "@/components/stay-image";
 import { getStays, REGIONS } from "@/lib/data";
 import { hotelCountLabel, REGION_GUIDE, t } from "@/lib/i18n";
-import { REGION_PHOTOS } from "@/lib/photos";
+import { PHOTOS, REGION_PHOTOS } from "@/lib/photos";
 import { pageMetadata } from "@/lib/seo";
 import { isLocale, SITE_URL } from "@/lib/site";
 
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/peru">) 
     description: t("regionsMetaDescription", locale),
     path: `/${locale}/peru`,
     alternates: { en: "/en/peru", es: "/es/peru" },
-    image: REGION_PHOTOS.lima.src,
+    image: PHOTOS.barranco.src,
   });
 }
 
@@ -60,7 +60,8 @@ export default async function PeruPage({
       </section>
       <section className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-10 md:gap-10">
         {REGIONS.map((region) => {
-          const photo = REGION_PHOTOS[region.slug];
+          const photo =
+            region.slug === "lima" ? PHOTOS.barranco : REGION_PHOTOS[region.slug];
           const guide = REGION_GUIDE[region.slug];
           const count = stays.filter((stay) => stay.region === region.slug).length;
           const href = `/${locale}/peru/${region.slug}`;
