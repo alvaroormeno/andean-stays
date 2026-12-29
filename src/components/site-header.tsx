@@ -13,7 +13,15 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   const searchParams = useSearchParams();
   const search = searchParams.toString() ? `?${searchParams.toString()}` : "";
   const [open, setOpen] = useState(false);
+  const [hash, setHash] = useState("");
   const menuId = useId();
+
+  useEffect(() => {
+    const syncHash = () => setHash(window.location.hash);
+    syncHash();
+    window.addEventListener("hashchange", syncHash);
+    return () => window.removeEventListener("hashchange", syncHash);
+  }, [pathname, search]);
 
   useEffect(() => {
     if (!open) return;
@@ -35,7 +43,11 @@ export function SiteHeader({ locale }: { locale: Locale }) {
         </Link>
 
         <div className="flex items-center gap-2 md:hidden">
-          <LanguageSwitch locale={locale} pathname={pathname} search={search} />
+          <LanguageSwitch
+            locale={locale}
+            pathname={pathname}
+            search={`${search}${hash}`}
+          />
           <button
             type="button"
             className="rounded-full border border-line px-3 py-1.5 text-sm text-charcoal"
@@ -50,7 +62,11 @@ export function SiteHeader({ locale }: { locale: Locale }) {
         <div className="hidden items-center gap-4 md:flex">
           <CountryPills locale={locale} />
           <NavLinks locale={locale} />
-          <LanguageSwitch locale={locale} pathname={pathname} search={search} />
+          <LanguageSwitch
+            locale={locale}
+            pathname={pathname}
+            search={`${search}${hash}`}
+          />
         </div>
       </div>
 

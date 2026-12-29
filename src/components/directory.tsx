@@ -2,6 +2,7 @@ import { FilterBar } from "@/components/filter-bar";
 import { StayCard } from "@/components/stay-card";
 import { filterStays, getStays, parseStayFilters } from "@/lib/data";
 import { t } from "@/lib/i18n";
+import { homepageStaysHref } from "@/lib/stays-list";
 import type { Locale } from "@/lib/site";
 import type { RegionSlug } from "@/lib/types";
 
@@ -18,7 +19,9 @@ export async function Directory({
 }) {
   const filters = parseStayFilters(await searchParams, lockedRegion);
   const stays = filterStays(getStays(country), filters);
-  const basePath = `/${locale}/${country}`;
+  const listPath = lockedRegion
+    ? `/${locale}/${country}/${lockedRegion}`
+    : homepageStaysHref(locale);
 
   return (
     <section id="stays" className="mx-auto max-w-6xl px-5 py-8">
@@ -36,7 +39,7 @@ export async function Directory({
           filters={filters}
           count={stays.length}
           lockedRegion={lockedRegion}
-          basePath={basePath}
+          basePath={listPath}
         />
       </div>
       {stays.length === 0 ? (

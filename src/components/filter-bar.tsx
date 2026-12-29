@@ -75,20 +75,28 @@ export function FilterBar({
     else params.delete("vibe");
 
     let nextPath = pathname;
+    let hash = "";
 
     if (lockedRegion && region && region !== lockedRegion) {
       nextPath = `/${locale}/peru/${region}`;
       params.delete("region");
-    } else if (lockedRegion && next.region === "") {
-      nextPath = `/${locale}/peru`;
+    } else if (lockedRegion && "region" in next && next.region === "") {
+      nextPath = `/${locale}`;
+      hash = "#stays";
+    } else if (!lockedRegion) {
+      nextPath = `/${locale}`;
+      hash = "#stays";
     }
 
     const nextQuery = params.toString();
-    router.push(nextQuery ? `${nextPath}?${nextQuery}` : nextPath);
+    const href = `${nextQuery ? `${nextPath}?${nextQuery}` : nextPath}${hash}`;
+    router.push(href, { scroll: false });
   }
 
   function clear() {
-    router.push(lockedRegion ? pathname : basePath);
+    router.push(lockedRegion ? pathname : basePath, {
+      scroll: false,
+    });
   }
 
   return (
