@@ -44,27 +44,28 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       es: "dormir-en-una-casona-lima-y-cusco",
     },
     title: {
-      en: "Casonas Worth Sleeping In, Starting with Cusco",
-      es: "Dormir en una casona antigua, de preferencia en Cusco",
+      en: "Six Historic Houses You Can Sleep In",
+      es: "Seis casonas antiguas donde puedes dormir",
     },
     dek: {
-      en: "Six historic houses in Cusco and Lima, and who each one suits.",
-      es: "Casas de época virreinal en Cusco y dos alternativas en Lima.",
+      en: "Three in Lima, three in Cusco, at very different prices.",
+      es: "Tres en Lima y tres en Cusco, para distintos presupuestos.",
     },
     description: {
-      en: "Historic houses turned hotels in Cusco and Lima, from a 16th-century manor to a heritage hostel in Barranco.",
-      es: "Casonas antiguas convertidas en hoteles en Cusco y Lima, con su historia y para qué tipo de viaje recomendamos cada una.",
+      en: "Historic houses turned hotels in Lima and Cusco, from a heritage hostel in Barranco to a 16th-century manor.",
+      es: "Casonas convertidas en hoteles en Lima y Cusco, desde un hostel en Barranco hasta una casa del siglo XVI.",
     },
     featuredStaySlugs: [
-      "inkaterra-la-casona",
-      "casa-san-blas-boutique-hotel",
-      "antigua-casona-san-blas",
-      "hotel-antigua-miraflores",
+      "hotel-b",
       "ancestral-hostel-barranco",
+      "hotel-antigua-miraflores",
+      "inkaterra-la-casona",
+      "antigua-casona-san-blas",
+      "casa-san-blas-boutique-hotel",
     ],
     directoryPath: {
-      en: "/en/peru/cusco?vibe=historic-casona",
-      es: "/es/peru/cusco?vibe=historic-casona",
+      en: "/en/peru?vibe=historic-casona",
+      es: "/es/peru?vibe=historic-casona",
     },
     image: "/images/destinations/san-blas-street.jpg",
     imageAlt: {
@@ -79,8 +80,8 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       es: "primera-noche-en-cusco-altura-calefaccion-donde-dormir",
     },
     title: {
-      en: "On Your First Night in Cusco, Avoid the Hills",
-      es: "Tu primera noche en Cusco, mejor lejos de las cuestas",
+      en: "Your First Night in Cusco: Stay Close to the Plaza",
+      es: "Tu primera noche en Cusco: quédate cerca de la plaza",
     },
     dek: {
       en: "Where to book near the center, and what to ask about heating and oxygen.",
@@ -114,8 +115,8 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       es: "valle-sagrado-o-cusco-primera-parada",
     },
     title: {
-      en: "Start Lower: The Sacred Valley Before Cusco",
-      es: "Primero el Valle Sagrado, después Cusco",
+      en: "Why We'd Start in the Sacred Valley",
+      es: "¿Y si empiezas por el Valle Sagrado?",
     },
     dek: {
       en: "Why we'd rearrange the usual order of a southern Peru trip, and where that plan falls short.",
