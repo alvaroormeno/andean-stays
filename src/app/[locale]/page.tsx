@@ -66,7 +66,7 @@ export default async function HomePage({
           </p>
           <div id="regions" className="mt-5 flex flex-wrap gap-2">
             <Link
-              href={`/${locale}/peru`}
+              href={`/${locale}#stays`}
               className="rounded-full bg-parchment px-3 py-2 text-sm text-charcoal no-underline"
             >
               {t("allPeru", locale)}

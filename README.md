@@ -30,13 +30,13 @@ npm run build
 
 Locale routes:
 
-- `/en` and `/es` — home
-- `/en/peru` and `/es/peru` — Peru directory
+- `/en` and `/es` — home, with the full stays list and filters at `#stays`
+- `/en/peru` and `/es/peru` — choose Lima, Cusco, or the Sacred Valley
 - `/en/peru/lima` — region directory, same pattern for `cusco` and `sacred-valley`
 - `/en/peru/lima/stays/hotel-b` — stay page
 - `/en/journal/...` and `/es/revista/...` — Journal
 
-Filters live in the query string, for example `?neighborhood=barranco` or `?vibe=historic-casona`. Neighborhood options depend on the selected region.
+Filters live in the query string, for example `/en?budget=boutique#stays` or `/en/peru/lima?neighborhood=barranco`. Neighborhood options depend on the selected region. Old `/en/peru?region=...` directory URLs redirect to the matching filtered list.
 
 ## Add a stay
 
