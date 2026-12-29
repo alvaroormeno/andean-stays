@@ -68,16 +68,16 @@ export default async function PeruPage({
           return (
             <article
               key={region.slug}
-              className="overflow-hidden rounded-2xl border border-line bg-cream"
+              className="rounded-2xl border border-line bg-cream"
             >
               <Link
                 href={href}
-                className="group grid grid-cols-1 no-underline md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]"
+                className="group grid grid-cols-1 rounded-t-2xl no-underline md:rounded-tl-2xl md:rounded-tr-2xl md:rounded-br-none md:rounded-bl-none md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]"
               >
                 <StayImage
                   src={photo.src}
                   alt={photo.alt[locale]}
-                  className="aspect-[4/3] w-full object-cover md:aspect-auto md:h-full md:min-h-[340px]"
+                  className="aspect-[4/3] w-full rounded-t-2xl object-cover md:aspect-auto md:h-full md:min-h-[340px] md:rounded-none md:rounded-tl-2xl"
                 />
                 <div className="flex flex-col justify-center px-5 py-6 md:px-8 md:py-10">
                   <h2 className="font-serif text-3xl font-medium text-charcoal md:text-4xl">
