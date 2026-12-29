@@ -5,6 +5,9 @@ type MdxModule = { default: ComponentType };
 
 const loaders: Record<Locale, Record<string, () => Promise<MdxModule>>> = {
   en: {
+    "a-day-in-barranco": () => import("@/content/journal/en/a-day-in-barranco.mdx"),
+    "a-morning-in-pisac": () =>
+      import("@/content/journal/en/a-morning-in-pisac.mdx"),
     "miraflores-vs-barranco": () =>
       import("@/content/journal/en/miraflores-vs-barranco.mdx"),
     "historic-casonas": () => import("@/content/journal/en/historic-casonas.mdx"),
@@ -15,6 +18,9 @@ const loaders: Record<Locale, Record<string, () => Promise<MdxModule>>> = {
       import("@/content/journal/en/ollantaytambo-train.mdx"),
   },
   es: {
+    "a-day-in-barranco": () => import("@/content/journal/es/un-dia-en-barranco.mdx"),
+    "a-morning-in-pisac": () =>
+      import("@/content/journal/es/una-manana-en-pisac.mdx"),
     "miraflores-vs-barranco": () =>
       import("@/content/journal/es/miraflores-vs-barranco.mdx"),
     "historic-casonas": () => import("@/content/journal/es/historic-casonas.mdx"),

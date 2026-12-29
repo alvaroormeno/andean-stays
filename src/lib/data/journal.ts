@@ -3,6 +3,64 @@ import type { Locale } from "@/lib/site";
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "a-day-in-barranco",
+    slugs: {
+      en: "a-day-in-barranco",
+      es: "un-dia-en-barranco",
+    },
+    title: {
+      en: "A Day in Barranco",
+      es: "Un día en Barranco",
+    },
+    dek: {
+      en: "A walk through Lima's old seaside resort, from colonial paintings to sunset on the cliffs.",
+      es: "Un paseo por el antiguo balneario de Lima, entre museos, casonas y el malecón.",
+    },
+    description: {
+      en: "A day on foot in Barranco, Lima: the Museo Pedro de Osma, the Bridge of Sighs, ceviche at Canta Rana and sunset on the clifftop malecón.",
+      es: "Un día a pie por Barranco: el Museo Pedro de Osma, el Puente de los Suspiros, un cebiche en Canta Rana y el atardecer en el malecón.",
+    },
+    featuredStaySlugs: ["second-home-peru"],
+    directoryPath: {
+      en: "/en/peru/lima?neighborhood=barranco",
+      es: "/es/peru/lima?neighborhood=barranco",
+    },
+    image: "/images/destinations/barranco-bridge.jpg",
+    imageAlt: {
+      en: "The Puente de los Suspiros in Barranco, Lima",
+      es: "El Puente de los Suspiros en Barranco, Lima",
+    },
+  },
+  {
+    id: "a-morning-in-pisac",
+    slugs: {
+      en: "a-morning-in-pisac",
+      es: "una-manana-en-pisac",
+    },
+    title: {
+      en: "A Morning in Písac",
+      es: "Una mañana en Písac",
+    },
+    dek: {
+      en: "From the craft market to the Inca terraces, at the entrance to the Sacred Valley.",
+      es: "Del mercado artesanal a los andenes incas, a la entrada del Valle Sagrado.",
+    },
+    description: {
+      en: "A morning in Písac, Peru: the craft market, Sunday Mass in Quechua and the Inca terraces on the mountain above town.",
+      es: "Una mañana en Písac: el mercado artesanal, la misa en quechua de los domingos y los andenes incas que están encima del pueblo.",
+    },
+    featuredStaySlugs: ["pisac-inn"],
+    directoryPath: {
+      en: "/en/peru/sacred-valley?neighborhood=pisac-maras",
+      es: "/es/peru/sacred-valley?neighborhood=pisac-maras",
+    },
+    image: "/images/placeholders/stay-01.svg",
+    imageAlt: {
+      en: "Placeholder image for Písac, not a photograph of the town",
+      es: "Marcador visual de Písac, no es una fotografía del pueblo",
+    },
+  },
+  {
     id: "miraflores-vs-barranco",
     slugs: {
       en: "miraflores-vs-barranco-where-to-stay-in-lima",
