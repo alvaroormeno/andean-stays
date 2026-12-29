@@ -154,7 +154,7 @@ export const REGION_GUIDE = {
   "sacred-valley": {
     body: {
       en: "The valley towns are lower than Cusco: Urubamba is at about 2,870 meters and Ollantaytambo at about 2,790. Around Urubamba you'll find hotels with gardens and mountain views. Ollantaytambo is handy if you're taking the train to Machu Picchu.",
-      es: "Sus pueblos están más abajo que Cusco: Urubamba queda a unos 2870 metros y Ollantaytambo, a unos 2790. En los alrededores de Urubamba hay hoteles con jardines y vista a las montañas, y Ollantaytambo te conviene si vas a tomar el tren a Machu Picchu.",
+      es: "Sus pueblos están a menor altura que Cusco: Urubamba queda a unos 2870 metros y Ollantaytambo, a unos 2790. En los alrededores de Urubamba hay hoteles con jardines y vista a las montañas, y Ollantaytambo te conviene si vas a tomar el tren a Machu Picchu.",
     },
     goodFor: {
       en: "your first nights in the mountains, or a slower few days with family.",
