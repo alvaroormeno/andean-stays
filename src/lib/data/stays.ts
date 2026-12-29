@@ -23,8 +23,8 @@ export const STAYS: Stay[] = [
     budget: "budget",
     vibes: ["historic-casona", "ocean-view"],
     why: {
-      en: "A heritage colonial house with dorms and private rooms, steps from the Puente de los Suspiros.",
-      es: "Una casona colonial con dormitorios y habitaciones privadas, a pasos del Puente de los Suspiros.",
+      en: "A heritage house in colonial style, with dorms and private rooms, steps from the Puente de los Suspiros.",
+      es: "Una casona de estilo colonial con dormitorios y habitaciones privadas, a pasos del Puente de los Suspiros.",
     },
     tip: {
       en: "The rooftop terrace looks out to the ocean at sunset. Breakfast isn't included, and the hostel doesn't accept children.",
@@ -59,8 +59,8 @@ export const STAYS: Stay[] = [
     budget: "mid-range",
     vibes: ["historic-casona"],
     why: {
-      en: "A restored pink Spanish Colonial mansion with a tranquil courtyard fountain.",
-      es: "Una casona colonial española de fachada rosada, restaurada, con una fuente tranquila en el patio.",
+      en: "A restored pink mansion in colonial style, built from 1923, with a tranquil courtyard fountain.",
+      es: "Una casona de estilo colonial español, construida desde 1923, con fachada rosada y una fuente tranquila en el patio.",
     },
     tip: {
       en: "It sits on a quiet street in busy Miraflores, and breakfast in the garden is included. It's about a 10-minute drive to the beach.",
@@ -478,7 +478,7 @@ export const STAYS: Stay[] = [
     },
     tip: {
       en: "Family casitas, a heated outdoor pool and a spa. At about 2,800 m, the valley is lower than Cusco, a gentler place to acclimatize.",
-      es: "Casitas familiares, piscina exterior climatizada y spa. A unos 2.800 m, el valle está más bajo que Cusco y es un lugar más suave para aclimatarse.",
+      es: "Casitas familiares, piscina exterior climatizada y spa. El valle está a unos 2800 metros, a menor altura que Cusco.",
     },
     image: stayPlaceholder(25),
   },

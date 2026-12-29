@@ -38,10 +38,14 @@ const components: MDXComponents = {
     />
   ),
   p: (props) => <p className="mt-4 text-[1.05rem] leading-7 text-charcoal" {...props} />,
-  ul: (props) => <ul className="mt-4 list-disc space-y-2 pl-5 leading-7" {...props} />,
-  ol: (props) => <ol className="mt-4 list-decimal space-y-2 pl-5 leading-7" {...props} />,
+  ul: (props) => (
+    <ul className="mt-4 list-disc space-y-2 pl-6 text-[1.05rem] leading-7 text-charcoal" {...props} />
+  ),
+  ol: (props) => (
+    <ol className="mt-4 list-decimal space-y-2 pl-6 text-[1.05rem] leading-7 text-charcoal" {...props} />
+  ),
   li: (props) => <li className="pl-1" {...props} />,
-  strong: (props) => <strong className="font-semibold" {...props} />,
+  strong: (props) => <strong className="font-semibold text-charcoal" {...props} />,
 };
 
 export function useMDXComponents(): MDXComponents {

@@ -52,7 +52,7 @@ export const UI = {
   photoCredits: { en: "Photo credits", es: "Créditos de fotos" },
   altitudeNote: {
     en: "Altitude-Friendly means the stay is in a Sacred Valley town lower than Cusco city, or the property publicly confirms oxygen support or an on-site hyperbaric chamber.",
-    es: "Ideal para la altura significa que la estancia está en un pueblo del Valle Sagrado más bajo que la ciudad de Cusco, o que el establecimiento confirma públicamente apoyo de oxígeno o una cámara hiperbárica en el lugar.",
+    es: "Ideal para la altura quiere decir que el hotel queda en un pueblo del Valle Sagrado, a menor altura que la ciudad de Cusco, o que ofrece oxígeno o cámara hiperbárica, según informa el propio hotel.",
   },
   photoNote: {
     en: "Stay cards use editorial placeholders until licensed hotel photographs are added. They are not photographs of each property.",
@@ -154,7 +154,7 @@ export const REGION_GUIDE = {
   "sacred-valley": {
     body: {
       en: "The valley towns are lower than Cusco: Urubamba is at about 2,870 meters and Ollantaytambo at about 2,790. Around Urubamba you'll find hotels with gardens and mountain views. Ollantaytambo is handy if you're taking the train to Machu Picchu.",
-      es: "Sus pueblos están más abajo que Cusco: Urubamba queda a unos 2870 metros y Ollantaytambo, a unos 2790. En los alrededores de Urubamba hay hoteles con jardines y vista a las montañas, y Ollantaytambo te conviene si vas a tomar el tren a Machu Picchu.",
+      es: "Sus pueblos están a menor altura que Cusco: Urubamba queda a unos 2870 metros y Ollantaytambo, a unos 2790. En los alrededores de Urubamba hay hoteles con jardines y vista a las montañas, y Ollantaytambo te conviene si vas a tomar el tren a Machu Picchu.",
     },
     goodFor: {
       en: "your first nights in the mountains, or a slower few days with family.",
