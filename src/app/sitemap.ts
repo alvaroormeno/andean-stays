@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   add("/en", "/es");
   add("/en/peru", "/es/peru");
   add("/en/journal", "/es/revista");
+  add("/en/credits", "/es/creditos");
 
   for (const region of REGIONS) {
     add(`/en/peru/${region.slug}`, `/es/peru/${region.slug}`);

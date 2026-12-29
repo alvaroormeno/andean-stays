@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
+import { PhotoCreditLine } from "@/components/photo-credit";
 import { StayCard } from "@/components/stay-card";
 import { StayImage } from "@/components/stay-image";
 import { getJournalArticleBySlug, getStayBySlug } from "@/lib/data";
 import { t } from "@/lib/i18n";
 import { loadJournalContent } from "@/lib/journal-content";
+import { photoBySrc } from "@/lib/photos";
 import { journalBase, SITE_URL, type Locale } from "@/lib/site";
 
 export async function ArticlePage({
@@ -46,9 +48,12 @@ export async function ArticlePage({
       <p className="mt-3 text-lg text-sage">{article.dek[locale]}</p>
       <StayImage
         src={article.image}
-        alt=""
+        alt={article.imageAlt[locale]}
         className="mt-6 aspect-[16/8] w-full rounded-2xl object-cover"
       />
+      {photoBySrc(article.image) ? (
+        <PhotoCreditLine photo={photoBySrc(article.image)!} locale={locale} />
+      ) : null}
       <div className="mt-4">
         <Content />
       </div>

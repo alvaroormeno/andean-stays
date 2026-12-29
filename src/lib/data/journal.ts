@@ -31,7 +31,11 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       en: "/en/peru/lima?neighborhood=barranco",
       es: "/es/peru/lima?neighborhood=barranco",
     },
-    image: "/images/placeholders/lima.svg",
+    image: "/images/destinations/barranco-bridge.jpg",
+    imageAlt: {
+      en: "The Puente de los Suspiros in Barranco, Lima",
+      es: "El Puente de los Suspiros en Barranco, Lima",
+    },
   },
   {
     id: "historic-casonas",
@@ -62,7 +66,11 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       en: "/en/peru/cusco?vibe=historic-casona",
       es: "/es/peru/cusco?vibe=historic-casona",
     },
-    image: "/images/placeholders/cusco.svg",
+    image: "/images/destinations/san-blas-street.jpg",
+    imageAlt: {
+      en: "A cobbled street in San Blas, Cusco, lined with colonial walls and wooden balconies",
+      es: "Una calle empedrada de San Blas, en Cusco, entre muros coloniales y balcones de madera",
+    },
   },
   {
     id: "first-night-cusco",
@@ -93,7 +101,11 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       en: "/en/peru/cusco?vibe=altitude-friendly",
       es: "/es/peru/cusco?vibe=altitude-friendly",
     },
-    image: "/images/placeholders/cusco.svg",
+    image: "/images/destinations/cusco-plaza.jpg",
+    imageAlt: {
+      en: "Sunset over Cusco’s Plaza de Armas, with the cathedral and surrounding hills",
+      es: "Atardecer en la Plaza de Armas de Cusco, con la catedral y los cerros alrededor",
+    },
   },
   {
     id: "sacred-valley-or-cusco",
@@ -123,7 +135,11 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       en: "/en/peru/sacred-valley?vibe=altitude-friendly",
       es: "/es/peru/sacred-valley?vibe=altitude-friendly",
     },
-    image: "/images/placeholders/valley.svg",
+    image: "/images/destinations/sacred-valley-lamay.jpg",
+    imageAlt: {
+      en: "Late light over the Sacred Valley near Lamay, with the river and terraced slopes",
+      es: "Luz de la tarde sobre el Valle Sagrado cerca de Lamay, con el río y las laderas",
+    },
   },
   {
     id: "ollantaytambo-train",
@@ -152,7 +168,11 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       en: "/en/peru/sacred-valley?neighborhood=ollantaytambo",
       es: "/es/peru/sacred-valley?neighborhood=ollantaytambo",
     },
-    image: "/images/placeholders/valley.svg",
+    image: "/images/destinations/ollantaytambo-town.jpg",
+    imageAlt: {
+      en: "The town of Ollantaytambo in the Sacred Valley, with steep mountains behind the rooftops",
+      es: "El pueblo de Ollantaytambo en el Valle Sagrado, con montañas empinadas detrás de los tejados",
+    },
   },
 ];
 

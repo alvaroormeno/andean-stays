@@ -95,7 +95,11 @@ export default async function StayPage({
       <div className="mt-6 overflow-hidden rounded-2xl border border-line bg-cream">
         <StayImage
           src={stay.image}
-          alt={`${stay.name}, ${neighborhood?.name[locale] ?? ""}`}
+          alt={
+            locale === "es"
+              ? `Marcador visual de ${stay.name}, no es una fotografía del hotel`
+              : `Placeholder image for ${stay.name}, not a photograph of the hotel`
+          }
           className="aspect-[16/8] w-full object-cover"
           priority
         />

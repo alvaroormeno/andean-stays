@@ -87,4 +87,5 @@ export type JournalArticle = {
   featuredStaySlugs: string[];
   directoryPath: Record<Locale, string>;
   image: string;
+  imageAlt: Localized;
 };

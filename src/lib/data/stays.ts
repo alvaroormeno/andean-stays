@@ -1,8 +1,17 @@
 import type { Stay } from "@/lib/types";
 
-const LIMA = "/images/placeholders/lima.svg";
-const CUSCO = "/images/placeholders/cusco.svg";
-const VALLEY = "/images/placeholders/valley.svg";
+const STAY_PLACEHOLDERS = [
+  "/images/placeholders/stay-01.svg",
+  "/images/placeholders/stay-02.svg",
+  "/images/placeholders/stay-03.svg",
+  "/images/placeholders/stay-04.svg",
+  "/images/placeholders/stay-05.svg",
+  "/images/placeholders/stay-06.svg",
+] as const;
+
+function stayPlaceholder(index: number): string {
+  return STAY_PLACEHOLDERS[index % STAY_PLACEHOLDERS.length];
+}
 
 export const STAYS: Stay[] = [
   {
@@ -21,7 +30,7 @@ export const STAYS: Stay[] = [
       en: "The rooftop terrace looks out to the ocean at sunset. Breakfast isn't included, and the hostel doesn't accept children.",
       es: "La terraza mira al mar al atardecer. El desayuno no está incluido y el hostel no acepta niños.",
     },
-    image: LIMA,
+    image: stayPlaceholder(0),
   },
   {
     slug: "pariwana-hostel-lima",
@@ -39,7 +48,7 @@ export const STAYS: Stay[] = [
       en: "Central Miraflores, walkable to Parque Kennedy. It's lively, so light sleepers may want a private room.",
       es: "Está en el centro de Miraflores, a pie del Parque Kennedy. Es animado, así que si duermes ligero conviene una habitación privada.",
     },
-    image: LIMA,
+    image: stayPlaceholder(1),
   },
   {
     slug: "hotel-antigua-miraflores",
@@ -57,7 +66,7 @@ export const STAYS: Stay[] = [
       en: "It sits on a quiet street in busy Miraflores, and breakfast in the garden is included. It's about a 10-minute drive to the beach.",
       es: "Está en una calle quieta de un Miraflores movido, y el desayuno en el jardín está incluido. La playa queda a unos 10 minutos en auto.",
     },
-    image: LIMA,
+    image: stayPlaceholder(2),
   },
   {
     slug: "arte-hotel-lima",
@@ -75,7 +84,7 @@ export const STAYS: Stay[] = [
       en: "Good value in leafy San Isidro, handy for El Olivar walks and nearby restaurants. Most Lima sights are a short taxi ride away.",
       es: "Buena relación calidad-precio en el San Isidro arbolado, práctico para caminar El Olivar y los restaurantes cercanos. La mayoría de los atractivos de Lima quedan a un taxi corto.",
     },
-    image: LIMA,
+    image: stayPlaceholder(3),
   },
   {
     slug: "hotel-b",
@@ -93,7 +102,7 @@ export const STAYS: Stay[] = [
       en: "It's in the heart of bohemian Barranco, with a rooftop terrace over the Pacific and bike rentals for the malecón.",
       es: "Está en el corazón del Barranco bohemio, con terraza sobre el Pacífico y alquiler de bicicletas para el malecón.",
     },
-    image: LIMA,
+    image: stayPlaceholder(4),
   },
   {
     slug: "second-home-peru",
@@ -111,7 +120,7 @@ export const STAYS: Stay[] = [
       en: "Ocean-view rooms face the Pacific from the Barranco cliffs. A short walk reaches the Puente de los Suspiros.",
       es: "Las habitaciones con vista al mar miran el Pacífico desde los acantilados de Barranco. El Puente de los Suspiros queda a poca caminata.",
     },
-    image: LIMA,
+    image: stayPlaceholder(5),
   },
   {
     slug: "manto-hotel-lima-mgallery",
@@ -129,7 +138,7 @@ export const STAYS: Stay[] = [
       en: "Calm and walkable, next to El Olivar and a short stroll from the Miraflores malecón. Saya restaurant is on site.",
       es: "Tranquilo y caminable, junto a El Olivar y a poca distancia del malecón de Miraflores. El restaurante Saya está en el hotel.",
     },
-    image: LIMA,
+    image: stayPlaceholder(6),
   },
   {
     slug: "belmond-miraflores-park",
@@ -147,7 +156,7 @@ export const STAYS: Stay[] = [
       en: "Rooms and suites have ocean views, and the malecón is ideal for coastal walks. The hotel stays open during outdoor facade work, expected to end in mid-January 2027.",
       es: "Las habitaciones y suites tienen vista al mar, y el malecón es ideal para caminar por la costa. El hotel sigue abierto durante trabajos de fachada al aire libre, previstos hasta mediados de enero de 2027.",
     },
-    image: LIMA,
+    image: stayPlaceholder(7),
   },
   {
     slug: "country-club-lima-hotel",
@@ -165,7 +174,7 @@ export const STAYS: Stay[] = [
       en: "On a quiet, embassy-lined street in San Isidro. Most attractions are beyond walking distance, so plan on taxis.",
       es: "En una calle quieta de San Isidro, rodeada de embajadas. La mayoría de los atractivos no quedan a pie, así que conviene planear taxis.",
     },
-    image: LIMA,
+    image: stayPlaceholder(8),
   },
   {
     slug: "pariwana-hostel-cusco",
@@ -183,7 +192,7 @@ export const STAYS: Stay[] = [
       en: "The hostel lists oxygen support among its features. It's social with daily activities, so it can be lively on weekends.",
       es: "El hostel incluye apoyo de oxígeno entre sus servicios. Es social y tiene actividades diarias, así que los fines de semana puede estar animado.",
     },
-    image: CUSCO,
+    image: stayPlaceholder(9),
   },
   {
     slug: "hostal-madre-tierra",
@@ -201,7 +210,7 @@ export const STAYS: Stay[] = [
       en: "Rooms are heated, and some have a private fireplace. San Blas is uphill from the Plaza de Armas, so take it slowly on arrival day.",
       es: "Las habitaciones tienen calefacción y algunas tienen chimenea privada. San Blas queda cuesta arriba desde la Plaza de Armas, así que el día de llegada conviene ir con calma.",
     },
-    image: CUSCO,
+    image: stayPlaceholder(10),
   },
   {
     slug: "tierra-viva-cusco-san-blas",
@@ -210,16 +219,16 @@ export const STAYS: Stay[] = [
     region: "cusco",
     neighborhood: "san-blas",
     budget: "mid-range",
-    vibes: ["historic-casona", "altitude-friendly"],
+    vibes: ["historic-casona"],
     why: {
       en: "A renovated colonial building in San Blas where every room faces the courtyard.",
       es: "Un edificio colonial renovado en San Blas, donde todas las habitaciones dan al patio.",
     },
     tip: {
-      en: "Heating in all rooms and free oxygen. Courtyard-facing rooms are quieter, and the walk up to San Blas is steep.",
-      es: "Calefacción en todas las habitaciones y oxígeno gratuito. Las habitaciones al patio son más quietas, y la subida a San Blas es empinada.",
+      en: "Courtyard-facing rooms are quieter, and the walk up to San Blas is steep.",
+      es: "Las habitaciones al patio son más quietas, y la subida a San Blas es empinada.",
     },
-    image: CUSCO,
+    image: stayPlaceholder(11),
   },
   {
     slug: "tierra-viva-cusco-centro",
@@ -237,7 +246,7 @@ export const STAYS: Stay[] = [
       en: "Easier on the legs than the San Blas hill, and near San Pedro station. Ask for a quiet room away from the street.",
       es: "Más amable para las piernas que la cuesta de San Blas, y cerca de la estación de San Pedro. Pide una habitación quieta, lejos de la calle.",
     },
-    image: CUSCO,
+    image: stayPlaceholder(12),
   },
   {
     slug: "antigua-casona-san-blas",
@@ -255,7 +264,7 @@ export const STAYS: Stay[] = [
       en: "In-room heating and soundproofing, plus a hyperbaric chamber for altitude adaptation. It's uphill in San Blas.",
       es: "Calefacción y aislamiento acústico en las habitaciones, además de una cámara hiperbárica para adaptarse a la altura. Queda cuesta arriba, en San Blas.",
     },
-    image: CUSCO,
+    image: stayPlaceholder(13),
   },
   {
     slug: "casa-san-blas-boutique-hotel",
@@ -264,7 +273,7 @@ export const STAYS: Stay[] = [
     region: "cusco",
     neighborhood: "san-blas",
     budget: "boutique",
-    vibes: ["historic-casona", "design", "altitude-friendly"],
+    vibes: ["historic-casona", "design"],
     why: {
       en: "Eighteen rooms on Calle Tocuyeros, each named in Quechua after a motif from Andean textile art.",
       es: "Dieciocho habitaciones en Calle Tocuyeros, cada una con un nombre en quechua tomado de un motivo del arte textil andino.",
@@ -273,7 +282,7 @@ export const STAYS: Stay[] = [
       en: "Every room has heating and hot water bottles for the bed. Breakfast boxes are available before 6:30 AM for early tours.",
       es: "Todas las habitaciones tienen calefacción y bolsas de agua caliente para la cama. Hay cajas de desayuno antes de las 6:30 a. m. para tours tempranos.",
     },
-    image: CUSCO,
+    image: stayPlaceholder(14),
   },
   {
     slug: "inkaterra-la-casona",
@@ -282,16 +291,16 @@ export const STAYS: Stay[] = [
     region: "cusco",
     neighborhood: "centro-historico",
     budget: "boutique",
-    vibes: ["historic-casona", "altitude-friendly"],
+    vibes: ["historic-casona"],
     why: {
       en: "An intimate 11-suite manor from the 16th century on quiet Plaza Las Nazarenas, with two Michelin Keys.",
       es: "Una casona íntima de 11 suites, del siglo XVI, en la quieta Plaza Las Nazarenas, con dos Llaves Michelin.",
     },
     tip: {
-      en: "Suites have fireplaces and heated floors, and in-room oxygen is included. Plaza Las Nazarenas is a few steps from the Plaza de Armas.",
-      es: "Las suites tienen chimenea y piso radiante, y el oxígeno en la habitación está incluido. La Plaza Las Nazarenas queda a pocos pasos de la Plaza de Armas.",
+      en: "Suites have fireplaces and heated floors. Plaza Las Nazarenas is a few steps from the Plaza de Armas.",
+      es: "Las suites tienen chimenea y piso radiante. La Plaza Las Nazarenas queda a pocos pasos de la Plaza de Armas.",
     },
-    image: CUSCO,
+    image: stayPlaceholder(15),
   },
   {
     slug: "monasterio-a-belmond-hotel",
@@ -309,7 +318,7 @@ export const STAYS: Stay[] = [
       en: "Only some rooms and suites are oxygen-enriched, so check that your room says \"with oxygen\" when booking.",
       es: "Solo algunas habitaciones y suites tienen oxígeno, así que al reservar confirma que la tuya diga \"con oxígeno\".",
     },
-    image: CUSCO,
+    image: stayPlaceholder(16),
   },
   {
     slug: "palacio-del-inka-a-luxury-collection-hotel",
@@ -327,7 +336,7 @@ export const STAYS: Stay[] = [
       en: "Flat and central, a few blocks from the Plaza de Armas, which helps on a first day at altitude. Original Inca walls remain inside.",
       es: "Plano y céntrico, a pocas cuadras de la Plaza de Armas, lo que ayuda el primer día en altura. Adentro se conservan muros incas originales.",
     },
-    image: CUSCO,
+    image: stayPlaceholder(17),
   },
   {
     slug: "hostal-chaska-wasi",
@@ -336,7 +345,7 @@ export const STAYS: Stay[] = [
     region: "sacred-valley",
     neighborhood: "ollantaytambo",
     budget: "budget",
-    vibes: ["mountain-views"],
+    vibes: ["mountain-views", "altitude-friendly"],
     why: {
       en: "A small, owner-run hostel with dorms, doubles and a mountain-view rooftop, just south of the main square.",
       es: "Un hostel pequeño, llevado por sus dueños, con dormitorios, dobles y una azotea con vista a las montañas, justo al sur de la plaza principal.",
@@ -345,7 +354,7 @@ export const STAYS: Stay[] = [
       en: "About 18 minutes on foot from the train station. Some rooms share a bathroom, and it's aimed at backpackers.",
       es: "Queda a unos 18 minutos a pie de la estación de tren. Algunas habitaciones comparten baño, y está pensado para mochileros.",
     },
-    image: VALLEY,
+    image: stayPlaceholder(18),
   },
   {
     slug: "pisac-inn",
@@ -354,7 +363,7 @@ export const STAYS: Stay[] = [
     region: "sacred-valley",
     neighborhood: "pisac-maras",
     budget: "budget",
-    vibes: [],
+    vibes: ["altitude-friendly"],
     why: {
       en: "A family-run inn of 11 rooms around a flowered patio, right on Pisac's market square since 1993.",
       es: "Una posada familiar de 11 habitaciones alrededor de un patio con flores, en la plaza del mercado de Pisac desde 1993.",
@@ -363,7 +372,7 @@ export const STAYS: Stay[] = [
       en: "Ask for a patio-side room if you sleep lightly, since fiestas with bands happen on the plaza. Breakfast is cooked to order.",
       es: "Si duermes ligero, pide una habitación hacia el patio, porque en la plaza hay fiestas con bandas. El desayuno se prepara al momento.",
     },
-    image: VALLEY,
+    image: stayPlaceholder(19),
   },
   {
     slug: "tierra-viva-ollantaytambo",
@@ -372,7 +381,7 @@ export const STAYS: Stay[] = [
     region: "sacred-valley",
     neighborhood: "ollantaytambo",
     budget: "mid-range",
-    vibes: ["mountain-views"],
+    vibes: ["mountain-views", "altitude-friendly"],
     why: {
       en: "The long-running Pakaritampu, reopened under Tierra Viva in April 2026, with gardens and terraces.",
       es: "El histórico Pakaritampu, reabierto bajo Tierra Viva en abril de 2026, con jardines y terrazas.",
@@ -381,7 +390,7 @@ export const STAYS: Stay[] = [
       en: "Two minutes' walk from the Machu Picchu train station and 600 m from the ruins and main square. Breakfast is included.",
       es: "A dos minutos a pie de la estación del tren a Machu Picchu y a 600 m de las ruinas y la plaza principal. El desayuno está incluido.",
     },
-    image: VALLEY,
+    image: stayPlaceholder(20),
   },
   {
     slug: "tierra-viva-valle-sagrado",
@@ -390,16 +399,16 @@ export const STAYS: Stay[] = [
     region: "sacred-valley",
     neighborhood: "urubamba",
     budget: "mid-range",
-    vibes: ["mountain-views", "family-friendly"],
+    vibes: ["mountain-views", "family-friendly", "altitude-friendly"],
     why: {
-      en: "A peaceful garden hotel in Yanahuara, just outside Urubamba, rated around 9.6 by guests.",
-      es: "Un hotel de jardín tranquilo en Yanahuara, a las afueras de Urubamba, con una valoración de huéspedes de alrededor de 9,6.",
+      en: "A peaceful garden hotel in Yanahuara, just outside Urubamba.",
+      es: "Un hotel de jardín tranquilo en Yanahuara, a las afueras de Urubamba.",
     },
     tip: {
       en: "Set outside the town center, so it's quieter. It has gardens, a spa and an airport shuttle.",
       es: "Está fuera del centro del pueblo, así que es más quieto. Tiene jardines, spa y traslado al aeropuerto.",
     },
-    image: VALLEY,
+    image: stayPlaceholder(21),
   },
   {
     slug: "el-albergue-ollantaytambo",
@@ -408,7 +417,7 @@ export const STAYS: Stay[] = [
     region: "sacred-valley",
     neighborhood: "ollantaytambo",
     budget: "boutique",
-    vibes: ["mountain-views", "family-friendly"],
+    vibes: ["mountain-views", "family-friendly", "altitude-friendly"],
     why: {
       en: "Garden rooms right behind the Ollantaytambo platform, with an organic farm, the Café Mayu roastery and a distillery.",
       es: "Habitaciones con jardín justo detrás del andén de Ollantaytambo, con granja orgánica, el tostadero Café Mayu y una destilería.",
@@ -417,7 +426,7 @@ export const STAYS: Stay[] = [
       en: "Every room has heating. Superior Garden and Balcony rooms sit furthest from the platform, away from train noise. The two-bedroom Casita suits families.",
       es: "Todas las habitaciones tienen calefacción. Las Superior Garden y Balcony quedan más lejos del andén, lejos del ruido del tren. La Casita de dos dormitorios sirve para familias.",
     },
-    image: VALLEY,
+    image: stayPlaceholder(22),
   },
   {
     slug: "aranwa-sacred-valley-hotel-wellness",
@@ -426,7 +435,7 @@ export const STAYS: Stay[] = [
     region: "sacred-valley",
     neighborhood: "urubamba",
     budget: "boutique",
-    vibes: ["historic-casona", "mountain-views"],
+    vibes: ["historic-casona", "mountain-views", "altitude-friendly"],
     why: {
       en: "A restored 17th-century colonial hacienda on the Vilcanota River, combining colonial heritage with contemporary comfort.",
       es: "Una hacienda colonial del siglo XVII restaurada junto al río Vilcanota, que combina patrimonio colonial con confort contemporáneo.",
@@ -435,7 +444,7 @@ export const STAYS: Stay[] = [
       en: "A countryside retreat outside town, with a spa and a year-round outdoor pool. Plan on a taxi for trips into Urubamba.",
       es: "Un retiro de campo fuera del pueblo, con spa y piscina exterior todo el año. Para ir a Urubamba, cuenta con un taxi.",
     },
-    image: VALLEY,
+    image: stayPlaceholder(23),
   },
   {
     slug: "casa-andina-premium-valle-sagrado",
@@ -444,7 +453,7 @@ export const STAYS: Stay[] = [
     region: "sacred-valley",
     neighborhood: "urubamba",
     budget: "boutique",
-    vibes: ["mountain-views", "family-friendly"],
+    vibes: ["mountain-views", "family-friendly", "altitude-friendly"],
     why: {
       en: "A chalet-style retreat in Yanahuara with landscaped gardens, Andean views and its own planetarium.",
       es: "Un retiro tipo chalet en Yanahuara, con jardines, vista andina y su propio planetario.",
@@ -453,7 +462,7 @@ export const STAYS: Stay[] = [
       en: "Good for families, with children's games, alpaca feeding and evening bonfires. About 20 minutes by car from Ollantaytambo.",
       es: "Buena opción para familias, con juegos para niños, alimentación de alpacas y fogatas por la noche. Queda a unos 20 minutos en auto de Ollantaytambo.",
     },
-    image: VALLEY,
+    image: stayPlaceholder(24),
   },
   {
     slug: "sol-y-luna",
@@ -462,7 +471,7 @@ export const STAYS: Stay[] = [
     region: "sacred-valley",
     neighborhood: "urubamba",
     budget: "splurge",
-    vibes: ["mountain-views", "family-friendly", "design"],
+    vibes: ["mountain-views", "family-friendly", "design", "altitude-friendly"],
     why: {
       en: "A Relais & Châteaux lodge of colorful casitas set in gardens, with Peruvian Paso horses on site.",
       es: "Un lodge Relais & Châteaux de casitas de colores entre jardines, con caballos de paso peruanos en el mismo lugar.",
@@ -471,7 +480,7 @@ export const STAYS: Stay[] = [
       en: "Family casitas, a heated outdoor pool and a spa. At about 2,800 m, the valley is lower than Cusco, a gentler place to acclimatize.",
       es: "Casitas familiares, piscina exterior climatizada y spa. A unos 2.800 m, el valle está más bajo que Cusco y es un lugar más suave para aclimatarse.",
     },
-    image: VALLEY,
+    image: stayPlaceholder(25),
   },
   {
     slug: "rio-sagrado-a-belmond-hotel",
@@ -489,6 +498,6 @@ export const STAYS: Stay[] = [
       en: "It has its own private train station for Machu Picchu, a heated pool and the Mayu Willka spa. About 70 minutes by road from Cusco.",
       es: "Tiene su propia estación privada para el tren a Machu Picchu, piscina climatizada y el spa Mayu Willka. Queda a unos 70 minutos por carretera desde Cusco.",
     },
-    image: VALLEY,
+    image: stayPlaceholder(26),
   },
 ];

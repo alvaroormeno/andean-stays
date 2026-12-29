@@ -14,6 +14,10 @@ export function switchLocalePath(
   const currentLocale = parts[0] === "es" ? "es" : "en";
   parts[0] = nextLocale;
 
+  if (parts[1] === "credits" || parts[1] === "creditos") {
+    parts[1] = nextLocale === "es" ? "creditos" : "credits";
+  }
+
   if (parts[1] === "journal" || parts[1] === "revista") {
     parts[1] = journalBase(nextLocale);
     if (parts[2]) {

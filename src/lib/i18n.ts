@@ -61,9 +61,10 @@ export const UI = {
     en: "A quiet featured slot for small hotels that want to be seen first, without crowding the edit.",
     es: "Un espacio destacado y discreto para hoteles pequeños que quieran aparecer primero, sin saturar la selección.",
   },
-  soonNote: {
-    en: "Bolivia, Chile, and Ecuador are planned after Peru.",
-    es: "Bolivia, Chile y Ecuador están previstos después de Perú.",
+  photoCredits: { en: "Photo credits", es: "Créditos de fotos" },
+  altitudeNote: {
+    en: "Altitude-Friendly means the stay is in a Sacred Valley town lower than Cusco city, or the property publicly confirms oxygen support or an on-site hyperbaric chamber.",
+    es: "Ideal para la altura significa que la estancia está en un pueblo del Valle Sagrado más bajo que la ciudad de Cusco, o que el establecimiento confirma públicamente apoyo de oxígeno o una cámara hiperbárica en el lugar.",
   },
   photoNote: {
     en: "Stay cards use editorial placeholders until licensed hotel photographs are added. They are not photographs of each property.",

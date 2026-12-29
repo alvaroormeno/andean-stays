@@ -74,7 +74,13 @@ The footer includes a short affiliate disclosure in both languages.
 
 ## Photos
 
-Each stay has one `image` field. v1 uses local SVG placeholders. When licensed photographs are available, drop the files into `public/images/stays/` and change that field. Do not hotlink hotel photos.
+Destination photographs for the hero, region pages, and Journal live in `public/images/destinations/`. Credits, photographers, and licenses are in `PHOTO_CREDITS.md` and on `/en/credits` and `/es/creditos`.
+
+Each stay has one `image` field. Until a hotel grants permission for its own photographs, that field points at a local placeholder. When licensed hotel photographs are available, drop the files into `public/images/stays/` and change that field. Do not hotlink hotel photos.
+
+## Altitude-Friendly
+
+A stay gets this tag when it is in a Sacred Valley town lower than Cusco city, or when the property publicly confirms oxygen support or an on-site hyperbaric chamber. Lima stays are not tagged, because the filter is about Andean altitude rather than sea level.
 
 ## Budget labels
 

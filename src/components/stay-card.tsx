@@ -20,7 +20,11 @@ export function StayCard({ stay, locale }: { stay: Stay; locale: Locale }) {
     <article className="flex flex-col overflow-hidden rounded-2xl border border-line bg-cream">
       <StayImage
         src={stay.image}
-        alt={`${stay.name}, ${neighborhood?.name[locale] ?? stay.neighborhood}`}
+        alt={
+          locale === "es"
+            ? `Marcador visual de ${stay.name}, no es una fotografía del hotel`
+            : `Placeholder image for ${stay.name}, not a photograph of the hotel`
+        }
         className="aspect-[4/3] w-full object-cover"
       />
       <div className="flex flex-1 flex-col gap-2 p-4">

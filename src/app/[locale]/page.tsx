@@ -4,8 +4,10 @@ import { Directory } from "@/components/directory";
 import { JsonLd } from "@/components/json-ld";
 import { JournalPreview } from "@/components/journal-preview";
 import { PhaseTwo } from "@/components/phase-two";
+import { PhotoCreditLine } from "@/components/photo-credit";
 import { StayImage } from "@/components/stay-image";
 import { REGIONS } from "@/lib/data";
+import { PHOTOS, REGION_PHOTOS } from "@/lib/photos";
 import { t } from "@/lib/i18n";
 import { pageMetadata } from "@/lib/seo";
 import { isLocale, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -23,7 +25,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">) {
     description: t("heroLead", locale),
     path: `/${locale}`,
     alternates: { en: "/en", es: "/es" },
-    image: "/images/placeholders/hero.svg",
+    image: PHOTOS.hero.src,
   });
 }
 
@@ -47,16 +49,12 @@ export default async function HomePage({
       />
       <section className="relative min-h-[420px]">
         <StayImage
-          src="/images/placeholders/hero.svg"
-          alt={
-            locale === "es"
-              ? "Marcador editorial de un valle andino al atardecer"
-              : "Editorial placeholder of an Andean valley at golden hour"
-          }
+          src={PHOTOS.hero.src}
+          alt={PHOTOS.hero.alt[locale]}
           className="absolute inset-0 h-full w-full object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[rgba(31,29,26,0.18)] to-[rgba(31,29,26,0.62)]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[rgba(31,29,26,0.28)] via-[rgba(31,29,26,0.42)] to-[rgba(31,29,26,0.78)]" />
         <div className="relative mx-auto flex min-h-[420px] max-w-6xl flex-col justify-end px-5 py-8">
           <p className="text-xs uppercase tracking-[0.14em] text-[#F3E6D4]">
             {t("heroKicker", locale)}
@@ -85,6 +83,34 @@ export default async function HomePage({
             ))}
           </div>
         </div>
+      </section>
+      <div className="mx-auto max-w-6xl px-5 pt-3">
+        <PhotoCreditLine photo={PHOTOS.hero} locale={locale} />
+      </div>
+      <section className="mx-auto grid max-w-6xl grid-cols-1 gap-4 px-5 pt-8 md:grid-cols-3">
+        {REGIONS.map((region) => {
+          const photo = REGION_PHOTOS[region.slug];
+          return (
+            <article
+              key={region.slug}
+              className="overflow-hidden rounded-2xl border border-line bg-cream"
+            >
+              <Link href={`/${locale}/peru/${region.slug}`} className="no-underline">
+                <StayImage
+                  src={photo.src}
+                  alt={photo.alt[locale]}
+                  className="aspect-[4/3] w-full object-cover"
+                />
+                <h2 className="px-4 pt-4 font-serif text-2xl font-medium text-charcoal">
+                  {region.name[locale]}
+                </h2>
+              </Link>
+              <div className="px-4 pb-4">
+                <PhotoCreditLine photo={photo} locale={locale} />
+              </div>
+            </article>
+          );
+        })}
       </section>
       <Suspense fallback={<div className="mx-auto max-w-6xl px-5 py-8 text-sage">…</div>}>
         <Directory locale={locale} searchParams={searchParams} />

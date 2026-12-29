@@ -16,7 +16,7 @@ export function pageMetadata({
   description,
   path,
   alternates,
-  image = "/images/placeholders/hero.svg",
+  image = "/images/destinations/hero-sacred-valley.jpg",
 }: {
   locale: Locale;
   title: string;

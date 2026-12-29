@@ -15,7 +15,7 @@ export async function generateMetadata({
     description: t("journalLead", locale),
     path: "/es/revista",
     alternates: { en: "/en/journal", es: "/es/revista" },
-    image: "/images/placeholders/journal.svg",
+    image: "/images/destinations/san-blas-street.jpg",
   });
 }
 
@@ -27,7 +27,7 @@ export default async function RevistaIndexPage({
   if (locale === "en") redirect("/en/journal");
   return (
     <div className="pt-6">
-      <JournalPreview locale={locale} />
+      <JournalPreview locale={locale} heading="h1" />
     </div>
   );
 }

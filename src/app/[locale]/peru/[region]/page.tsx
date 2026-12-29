@@ -2,7 +2,10 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Directory } from "@/components/directory";
 import { JsonLd } from "@/components/json-ld";
+import { PhotoCreditLine } from "@/components/photo-credit";
+import { StayImage } from "@/components/stay-image";
 import { getRegion, REGIONS } from "@/lib/data";
+import { REGION_PHOTOS } from "@/lib/photos";
 import { pageMetadata } from "@/lib/seo";
 import { isLocale, LOCALES, SITE_URL } from "@/lib/site";
 import type { RegionSlug } from "@/lib/types";
@@ -20,6 +23,7 @@ export async function generateMetadata({
   if (!isLocale(locale)) return {};
   const record = getRegion(region);
   if (!record) return {};
+  const photo = REGION_PHOTOS[record.slug];
   const title =
     locale === "es"
       ? `Estancias en ${record.name.es}`
@@ -37,6 +41,7 @@ export async function generateMetadata({
       en: `/en/peru/${record.slug}`,
       es: `/es/peru/${record.slug}`,
     },
+    image: photo.src,
   });
 }
 
@@ -48,6 +53,7 @@ export default async function RegionPage({
   if (!isLocale(locale)) notFound();
   const record = getRegion(region);
   if (!record) notFound();
+  const photo = REGION_PHOTOS[record.slug];
   return (
     <>
       <JsonLd
@@ -64,6 +70,13 @@ export default async function RegionPage({
           {locale === "es" ? "Perú" : "Peru"}
         </p>
         <h1 className="mt-2 font-serif text-4xl font-medium">{record.name[locale]}</h1>
+        <StayImage
+          src={photo.src}
+          alt={photo.alt[locale]}
+          className="mt-6 aspect-[16/7] w-full rounded-2xl object-cover"
+          priority
+        />
+        <PhotoCreditLine photo={photo} locale={locale} />
       </section>
       <Suspense fallback={<div className="mx-auto max-w-6xl px-5 py-8 text-sage">…</div>}>
         <Directory

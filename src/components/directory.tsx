@@ -29,6 +29,7 @@ export async function Directory({
         {t("directoryTitle", locale)}
       </h2>
       <p className="mt-2 max-w-2xl text-sm text-sage">{t("budgetNote", locale)}</p>
+      <p className="mt-1 max-w-2xl text-sm text-sage">{t("altitudeNote", locale)}</p>
       <div className="mt-5">
         <FilterBar
           locale={locale}
