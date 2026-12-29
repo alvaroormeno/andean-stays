@@ -49,18 +49,6 @@ export const UI = {
   read: { en: "Read the guide", es: "Leer la guía" },
   featuredStays: { en: "Featured stays", es: "Estancias destacadas" },
   openDirectory: { en: "Open the filtered directory", es: "Abrir el directorio filtrado" },
-  phase: { en: "Coming in Phase 2", es: "Próximamente en la Fase 2" },
-  phaseTitle: { en: "Room to grow, once v1 is live", es: "Espacio para crecer cuando v1 esté publicado" },
-  guidesTitle: { en: "Local Guides & Paid Activities", es: "Guías locales y actividades de pago" },
-  guidesBody: {
-    en: "A later tab for trusted local guides and bookable experiences around each stay.",
-    es: "Una pestaña posterior para guías locales de confianza y experiencias reservables cerca de cada estancia.",
-  },
-  partnersTitle: { en: "Featured Boutique Partners", es: "Socios boutique destacados" },
-  partnersBody: {
-    en: "A quiet featured slot for small hotels that want to be seen first, without crowding the edit.",
-    es: "Un espacio destacado y discreto para hoteles pequeños que quieran aparecer primero, sin saturar la selección.",
-  },
   photoCredits: { en: "Photo credits", es: "Créditos de fotos" },
   altitudeNote: {
     en: "Altitude-Friendly means the stay is in a Sacred Valley town lower than Cusco city, or the property publicly confirms oxygen support or an on-site hyperbaric chamber.",
