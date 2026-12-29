@@ -120,7 +120,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     },
     dek: {
       en: "Why we'd rearrange the usual order of a southern Peru trip, and where that plan falls short.",
-      es: "Cómo invertir el orden del viaje para dormir más abajo las primeras noches.",
+      es: "Si te preocupa la altura, puedes pasar las primeras noches en el valle y dejar Cusco para el final.",
     },
     description: {
       en: "Should you stay in the Sacred Valley or Cusco first? Altitude figures, a sample route and hotels around Urubamba.",

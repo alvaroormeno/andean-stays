@@ -478,7 +478,7 @@ export const STAYS: Stay[] = [
     },
     tip: {
       en: "Family casitas, a heated outdoor pool and a spa. At about 2,800 m, the valley is lower than Cusco, a gentler place to acclimatize.",
-      es: "Casitas familiares, piscina exterior climatizada y spa. A unos 2.800 m, el valle está más bajo que Cusco y es un lugar más suave para aclimatarse.",
+      es: "Casitas familiares, piscina exterior climatizada y spa. El valle está a unos 2800 metros, a menor altura que Cusco.",
     },
     image: stayPlaceholder(25),
   },
