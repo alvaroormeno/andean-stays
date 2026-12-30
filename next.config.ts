@@ -65,6 +65,26 @@ const nextConfig: NextConfig = {
         destination: "/en/journal/a-first-afternoon-in-cusco",
         permanent: true,
       },
+      {
+        source: "/en/journal/sacred-valley-or-cusco-gentler-first-stop",
+        destination: "/en/journal/the-river-and-cornfields-of-the-sacred-valley",
+        permanent: true,
+      },
+      {
+        source: "/es/revista/valle-sagrado-o-cusco-primera-parada",
+        destination: "/es/revista/el-rio-y-los-maizales-del-valle-sagrado",
+        permanent: true,
+      },
+      {
+        source: "/es/journal/sacred-valley-or-cusco-gentler-first-stop",
+        destination: "/es/revista/el-rio-y-los-maizales-del-valle-sagrado",
+        permanent: true,
+      },
+      {
+        source: "/en/revista/valle-sagrado-o-cusco-primera-parada",
+        destination: "/en/journal/the-river-and-cornfields-of-the-sacred-valley",
+        permanent: true,
+      },
     ];
   },
   cacheComponents: true,
