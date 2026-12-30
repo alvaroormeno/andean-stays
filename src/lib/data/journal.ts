@@ -155,30 +155,25 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
     id: "sacred-valley-or-cusco",
     slugs: {
-      en: "sacred-valley-or-cusco-gentler-first-stop",
-      es: "valle-sagrado-o-cusco-primera-parada",
+      en: "the-river-and-cornfields-of-the-sacred-valley",
+      es: "el-rio-y-los-maizales-del-valle-sagrado",
     },
     title: {
-      en: "Sacred Valley or Cusco? Why the Valley Is a Gentler First Stop",
-      es: "¿Valle Sagrado o Cusco? Por qué el valle es mejor para aclimatarte",
+      en: "The River and Cornfields of the Sacred Valley",
+      es: "El río y los maizales del Valle Sagrado",
     },
     dek: {
-      en: "The valley floor sits lower than Cusco, which is why many first nights belong there.",
-      es: "El fondo del valle está más bajo que Cusco, y por eso muchas primeras noches caben ahí.",
+      en: "A river with several names, fields of white corn and the towns around Urubamba.",
+      es: "Un río con varios nombres, chacras de choclo blanco y los pueblos alrededor de Urubamba.",
     },
     description: {
-      en: "Why Urubamba and the Sacred Valley floor can be a gentler first stop than Cusco.",
-      es: "Por qué Urubamba y el fondo del Valle Sagrado pueden ser una primera parada más suave que Cusco.",
+      en: "The Sacred Valley river, the white cornfields and the towns around Urubamba.",
+      es: "El río del Valle Sagrado, los maizales de choclo blanco y los pueblos alrededor de Urubamba.",
     },
-    featuredStaySlugs: [
-      "rio-sagrado-a-belmond-hotel",
-      "sol-y-luna",
-      "tierra-viva-valle-sagrado",
-      "aranwa-sacred-valley-hotel-wellness",
-    ],
+    featuredStaySlugs: ["rio-sagrado-a-belmond-hotel"],
     directoryPath: {
-      en: "/en/peru/sacred-valley?vibe=altitude-friendly",
-      es: "/es/peru/sacred-valley?vibe=altitude-friendly",
+      en: "/en/peru/sacred-valley",
+      es: "/es/peru/sacred-valley",
     },
     image: "/images/destinations/sacred-valley-lamay.jpg",
     imageAlt: {
