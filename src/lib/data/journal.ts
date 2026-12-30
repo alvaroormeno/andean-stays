@@ -61,6 +61,40 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     },
   },
   {
+    id: "historic-casonas",
+    slugs: {
+      en: "the-casonas-of-lima-and-cusco",
+      es: "las-casonas-de-lima-y-cusco",
+    },
+    title: {
+      en: "The Casonas of Lima and Cusco",
+      es: "Las casonas de Lima y de Cusco",
+    },
+    dek: {
+      en: "Courtyards, wooden balconies, and colonial houses built on Inca walls.",
+      es: "Patios, balcones de madera y casas coloniales levantadas sobre muros incas.",
+    },
+    description: {
+      en: "The casonas of Lima and Cusco: box balconies, courtyards, the 1746 earthquake and the colonial houses built on Inca walls.",
+      es: "Las casonas de Lima y de Cusco: balcones de cajón, patios, el terremoto de 1746 y las casas coloniales levantadas sobre muros incas.",
+    },
+    featuredStaySlugs: [
+      "hotel-antigua-miraflores",
+      "palacio-del-inka-a-luxury-collection-hotel",
+      "monasterio-a-belmond-hotel",
+      "casa-san-blas-boutique-hotel",
+    ],
+    directoryPath: {
+      en: "/en?vibe=historic-casona#stays",
+      es: "/es?vibe=historic-casona#stays",
+    },
+    image: "/images/destinations/san-blas-street.jpg",
+    imageAlt: {
+      en: "A cobbled street in San Blas, Cusco, lined with colonial walls and wooden balconies",
+      es: "Una calle empedrada de San Blas, en Cusco, entre muros coloniales y balcones de madera",
+    },
+  },
+  {
     id: "miraflores-vs-barranco",
     slugs: {
       en: "miraflores-vs-barranco-where-to-stay-in-lima",
@@ -93,41 +127,6 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     imageAlt: {
       en: "The Puente de los Suspiros in Barranco, Lima",
       es: "El Puente de los Suspiros en Barranco, Lima",
-    },
-  },
-  {
-    id: "historic-casonas",
-    slugs: {
-      en: "sleeping-in-a-casona-lima-and-cusco",
-      es: "dormir-en-una-casona-lima-y-cusco",
-    },
-    title: {
-      en: "Sleeping in a Casona: Lima and Cusco's Historic Houses",
-      es: "Dormir en una casona: las casas históricas de Lima y Cusco",
-    },
-    dek: {
-      en: "Courtyards, adobe, and houses that were here long before the hotels.",
-      es: "Patios, adobe y casas que estaban aquí mucho antes que los hoteles.",
-    },
-    description: {
-      en: "A guide to historic casona stays in Lima and Cusco, from Barranco to San Blas and the old center.",
-      es: "Una guía de casonas históricas en Lima y Cusco, de Barranco a San Blas y el centro antiguo.",
-    },
-    featuredStaySlugs: [
-      "antigua-casona-san-blas",
-      "casa-san-blas-boutique-hotel",
-      "inkaterra-la-casona",
-      "monasterio-a-belmond-hotel",
-      "hotel-antigua-miraflores",
-    ],
-    directoryPath: {
-      en: "/en/peru/cusco?vibe=historic-casona",
-      es: "/es/peru/cusco?vibe=historic-casona",
-    },
-    image: "/images/destinations/san-blas-street.jpg",
-    imageAlt: {
-      en: "A cobbled street in San Blas, Cusco, lined with colonial walls and wooden balconies",
-      es: "Una calle empedrada de San Blas, en Cusco, entre muros coloniales y balcones de madera",
     },
   },
   {

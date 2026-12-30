@@ -3,6 +3,30 @@ import createMDX from "@next/mdx";
 
 const nextConfig: NextConfig = {
   pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
+  async redirects() {
+    return [
+      {
+        source: "/en/journal/sleeping-in-a-casona-lima-and-cusco",
+        destination: "/en/journal/the-casonas-of-lima-and-cusco",
+        permanent: true,
+      },
+      {
+        source: "/es/revista/dormir-en-una-casona-lima-y-cusco",
+        destination: "/es/revista/las-casonas-de-lima-y-cusco",
+        permanent: true,
+      },
+      {
+        source: "/es/journal/sleeping-in-a-casona-lima-and-cusco",
+        destination: "/es/revista/las-casonas-de-lima-y-cusco",
+        permanent: true,
+      },
+      {
+        source: "/en/revista/dormir-en-una-casona-lima-y-cusco",
+        destination: "/en/journal/the-casonas-of-lima-and-cusco",
+        permanent: true,
+      },
+    ];
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
