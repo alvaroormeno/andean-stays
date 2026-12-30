@@ -126,31 +126,25 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
     id: "first-night-cusco",
     slugs: {
-      en: "first-night-in-cusco-altitude-heating-where-to-sleep",
-      es: "primera-noche-en-cusco-altura-calefaccion-donde-dormir",
+      en: "a-first-afternoon-in-cusco",
+      es: "la-primera-tarde-en-cusco",
     },
     title: {
-      en: "Your First Night in Cusco: Altitude, Heating and Where to Sleep",
-      es: "Tu primera noche en Cusco: altura, calefacción y dónde dormir bien",
+      en: "A First Afternoon in Cusco",
+      es: "La primera tarde en Cusco",
     },
     dek: {
-      en: "A slow first evening, a warm room, and a hotel that takes the altitude seriously.",
-      es: "Una primera noche con calma, una habitación abrigada y un hotel que se toma en serio la altura.",
+      en: "A square that was already the heart of the Inca city, a stone wall two blocks away and a century-old market for the next morning.",
+      es: "Una plaza que ya era el centro de la ciudad inca, un muro de piedra a dos cuadras y un mercado centenario para la mañana siguiente.",
     },
     description: {
-      en: "Where to sleep on a first night in Cusco, with notes on altitude, heating, and oxygen.",
-      es: "Dónde dormir la primera noche en Cusco, con notas sobre altura, calefacción y oxígeno.",
+      en: "A first afternoon in Cusco: the Plaza de Armas, the Inca wall on Hatun Rumiyoc and the San Pedro market for the next morning.",
+      es: "La primera tarde en Cusco: la Plaza de Armas, el muro inca de Hatun Rumiyoc y el mercado de San Pedro para la mañana siguiente.",
     },
-    featuredStaySlugs: [
-      "tierra-viva-cusco-san-blas",
-      "antigua-casona-san-blas",
-      "inkaterra-la-casona",
-      "monasterio-a-belmond-hotel",
-      "pariwana-hostel-cusco",
-    ],
+    featuredStaySlugs: ["tierra-viva-cusco-centro"],
     directoryPath: {
-      en: "/en/peru/cusco?vibe=altitude-friendly",
-      es: "/es/peru/cusco?vibe=altitude-friendly",
+      en: "/en/peru/cusco",
+      es: "/es/peru/cusco",
     },
     image: "/images/destinations/cusco-plaza.jpg",
     imageAlt: {
