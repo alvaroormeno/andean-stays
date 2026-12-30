@@ -97,31 +97,25 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
     id: "miraflores-vs-barranco",
     slugs: {
-      en: "miraflores-vs-barranco-where-to-stay-in-lima",
-      es: "miraflores-o-barranco-donde-alojarte-en-lima",
+      en: "miraflores-and-barranco",
+      es: "miraflores-y-barranco",
     },
     title: {
-      en: "Miraflores vs. Barranco: Where to Stay in Lima",
-      es: "¿Miraflores o Barranco? Dónde alojarte en Lima",
+      en: "Miraflores and Barranco, Side by Side",
+      es: "Miraflores y Barranco, uno al lado del otro",
     },
     dek: {
-      en: "Two coastal neighborhoods, two different Lima evenings.",
-      es: "Dos barrios junto al mar, dos maneras distintas de vivir Lima.",
+      en: "An adobe pyramid among apartment buildings, a row of parks above the sea and two old resort towns with a ravine between them.",
+      es: "Una huaca entre edificios, una fila de parques frente al mar y dos antiguos balnearios separados por una quebrada.",
     },
     description: {
-      en: "How to choose between Miraflores and Barranco, with curated Lima stays in each neighborhood.",
-      es: "Cómo elegir entre Miraflores y Barranco, con estancias curadas en cada barrio.",
+      en: "Miraflores and Barranco, Lima: Huaca Pucllana, the clifftop parks and two old resort towns separated by a ravine.",
+      es: "Miraflores y Barranco: la Huaca Pucllana, los parques frente al mar y dos antiguos balnearios separados por una quebrada.",
     },
-    featuredStaySlugs: [
-      "hotel-b",
-      "second-home-peru",
-      "ancestral-hostel-barranco",
-      "belmond-miraflores-park",
-      "hotel-antigua-miraflores",
-    ],
+    featuredStaySlugs: ["belmond-miraflores-park"],
     directoryPath: {
-      en: "/en/peru/lima?neighborhood=barranco",
-      es: "/es/peru/lima?neighborhood=barranco",
+      en: "/en/peru/lima",
+      es: "/es/peru/lima",
     },
     image: "/images/destinations/barranco-bridge.jpg",
     imageAlt: {
