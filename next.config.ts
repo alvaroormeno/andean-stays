@@ -45,6 +45,26 @@ const nextConfig: NextConfig = {
         destination: "/en/journal/miraflores-and-barranco",
         permanent: true,
       },
+      {
+        source: "/en/journal/first-night-in-cusco-altitude-heating-where-to-sleep",
+        destination: "/en/journal/a-first-afternoon-in-cusco",
+        permanent: true,
+      },
+      {
+        source: "/es/revista/primera-noche-en-cusco-altura-calefaccion-donde-dormir",
+        destination: "/es/revista/la-primera-tarde-en-cusco",
+        permanent: true,
+      },
+      {
+        source: "/es/journal/first-night-in-cusco-altitude-heating-where-to-sleep",
+        destination: "/es/revista/la-primera-tarde-en-cusco",
+        permanent: true,
+      },
+      {
+        source: "/en/revista/primera-noche-en-cusco-altura-calefaccion-donde-dormir",
+        destination: "/en/journal/a-first-afternoon-in-cusco",
+        permanent: true,
+      },
     ];
   },
   cacheComponents: true,
