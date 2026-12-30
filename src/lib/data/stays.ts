@@ -41,12 +41,12 @@ export const STAYS: Stay[] = [
     budget: "budget",
     vibes: [],
     why: {
-      en: "A big, social hostel on Av. José Larco with private rooms, a pool and a coworking area.",
-      es: "Un hostel grande y social en la Av. José Larco, con habitaciones privadas, piscina y un espacio de coworking.",
+      en: "A lively hostel on Av. José Larco with private rooms, a bar and a coworking area.",
+      es: "Un hostel animado en la avenida José Larco, con habitaciones privadas, bar y zona de coworking.",
     },
     tip: {
       en: "Central Miraflores, walkable to Parque Kennedy. It's lively, so light sleepers may want a private room.",
-      es: "Está en el centro de Miraflores, a pie del Parque Kennedy. Es animado, así que si duermes ligero conviene una habitación privada.",
+      es: "Queda en pleno Miraflores, a una cuadra del Parque Kennedy. Tiene bastante movimiento, así que si te molesta el ruido, puedes pedir una habitación privada.",
     },
     image: stayPlaceholder(1),
   },
@@ -186,11 +186,11 @@ export const STAYS: Stay[] = [
     vibes: ["altitude-friendly"],
     why: {
       en: "A well-run social hostel on Calle Quera in the historic center, with dorms and private rooms.",
-      es: "Un hostel social bien llevado en Calle Quera, en el centro histórico, con dormitorios y habitaciones privadas.",
+      es: "Un hostel bien organizado en la calle Quera, en el centro histórico, con habitaciones compartidas y privadas.",
     },
     tip: {
       en: "The hostel lists oxygen support among its features. It's social with daily activities, so it can be lively on weekends.",
-      es: "El hostel incluye apoyo de oxígeno entre sus servicios. Es social y tiene actividades diarias, así que los fines de semana puede estar animado.",
+      es: "Ofrecen oxígeno para la altura. Organizan actividades todos los días, así que los fines de semana puede haber bastante movimiento.",
     },
     image: stayPlaceholder(9),
   },
