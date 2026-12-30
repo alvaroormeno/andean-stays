@@ -25,6 +25,26 @@ const nextConfig: NextConfig = {
         destination: "/en/journal/the-casonas-of-lima-and-cusco",
         permanent: true,
       },
+      {
+        source: "/en/journal/miraflores-vs-barranco-where-to-stay-in-lima",
+        destination: "/en/journal/miraflores-and-barranco",
+        permanent: true,
+      },
+      {
+        source: "/es/revista/miraflores-o-barranco-donde-alojarte-en-lima",
+        destination: "/es/revista/miraflores-y-barranco",
+        permanent: true,
+      },
+      {
+        source: "/es/journal/miraflores-vs-barranco-where-to-stay-in-lima",
+        destination: "/es/revista/miraflores-y-barranco",
+        permanent: true,
+      },
+      {
+        source: "/en/revista/miraflores-o-barranco-donde-alojarte-en-lima",
+        destination: "/en/journal/miraflores-and-barranco",
+        permanent: true,
+      },
     ];
   },
   cacheComponents: true,
