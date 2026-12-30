@@ -311,8 +311,8 @@ export const STAYS: Stay[] = [
     budget: "splurge",
     vibes: ["historic-casona", "altitude-friendly"],
     why: {
-      en: "A former monastery from 1595 on Plazoleta Nazarenas, with cloisters, a baroque chapel and Cusco School paintings.",
-      es: "Un antiguo monasterio de 1595 en la Plazoleta Nazarenas, con claustros, una capilla barroca y pinturas de la Escuela Cusqueña.",
+      en: "A former seminary founded in 1598 on Plazoleta Nazarenas, with cloisters, a baroque chapel and Cusco School paintings.",
+      es: "Un antiguo seminario fundado en 1598 en la plazoleta de las Nazarenas, con claustros, una capilla barroca y pinturas de la Escuela Cusqueña.",
     },
     tip: {
       en: "Only some rooms and suites are oxygen-enriched, so check that your room says \"with oxygen\" when booking.",
