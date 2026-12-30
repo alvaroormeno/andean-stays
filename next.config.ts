@@ -85,6 +85,26 @@ const nextConfig: NextConfig = {
         destination: "/en/journal/the-river-and-cornfields-of-the-sacred-valley",
         permanent: true,
       },
+      {
+        source: "/en/journal/where-to-sleep-before-machu-picchu-ollantaytambo",
+        destination: "/en/journal/ollantaytambo-an-inca-town-where-people-still-live",
+        permanent: true,
+      },
+      {
+        source: "/es/revista/donde-dormir-antes-de-machu-picchu-ollantaytambo",
+        destination: "/es/revista/ollantaytambo-un-pueblo-inca-que-sigue-habitado",
+        permanent: true,
+      },
+      {
+        source: "/es/journal/where-to-sleep-before-machu-picchu-ollantaytambo",
+        destination: "/es/revista/ollantaytambo-un-pueblo-inca-que-sigue-habitado",
+        permanent: true,
+      },
+      {
+        source: "/en/revista/donde-dormir-antes-de-machu-picchu-ollantaytambo",
+        destination: "/en/journal/ollantaytambo-an-inca-town-where-people-still-live",
+        permanent: true,
+      },
     ];
   },
   cacheComponents: true,

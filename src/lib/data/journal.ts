@@ -184,26 +184,22 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
     id: "ollantaytambo-train",
     slugs: {
-      en: "where-to-sleep-before-machu-picchu-ollantaytambo",
-      es: "donde-dormir-antes-de-machu-picchu-ollantaytambo",
+      en: "ollantaytambo-an-inca-town-where-people-still-live",
+      es: "ollantaytambo-un-pueblo-inca-que-sigue-habitado",
     },
     title: {
-      en: "Where to Sleep Before Machu Picchu: Ollantaytambo and the Train",
-      es: "Dónde dormir antes de Machu Picchu: Ollantaytambo y el tren",
+      en: "Ollantaytambo, an Inca Town Where People Still Live",
+      es: "Ollantaytambo, un pueblo inca que sigue habitado",
     },
     dek: {
-      en: "A night by the platform makes the early train simpler.",
-      es: "Una noche junto al andén hace más simple el tren temprano.",
+      en: "Narrow streets, channels where water still runs and the train that follows the river to Machu Picchu.",
+      es: "Calles angostas, canales por los que todavía corre el agua y el tren que sigue el río hasta Machu Picchu.",
     },
     description: {
-      en: "Where to stay in Ollantaytambo the night before the train to Machu Picchu.",
-      es: "Dónde alojarte en Ollantaytambo la noche anterior al tren a Machu Picchu.",
+      en: "Ollantaytambo’s narrow streets, the Inca water channels and the train that follows the river to Machu Picchu.",
+      es: "Las calles angostas de Ollantaytambo, los canales por los que todavía corre el agua y el tren que sigue el río hasta Machu Picchu.",
     },
-    featuredStaySlugs: [
-      "el-albergue-ollantaytambo",
-      "tierra-viva-ollantaytambo",
-      "hostal-chaska-wasi",
-    ],
+    featuredStaySlugs: ["el-albergue-ollantaytambo"],
     directoryPath: {
       en: "/en/peru/sacred-valley?neighborhood=ollantaytambo",
       es: "/es/peru/sacred-valley?neighborhood=ollantaytambo",
